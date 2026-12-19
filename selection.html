@@ -14,8 +14,45 @@
   </figure>
   <figure class="model-tile" id="A400">
     <figcaption>A400</figcaption>
-    <svg viewBox="8 554 750 438" width="750" height="438" overflow="hidden" role="img" aria-label="Brown garage doors with vertical detailing and rectangular windows, 16 by 7 feet and 8 by 7 feet">
-      <image href="assets/garage-door-models.png" width="1536" height="1024"/>
+    <svg viewBox="8 554 750 438" width="750" height="438" overflow="hidden" role="img" aria-label="A400 brown garage doors, 16 by 7 feet and 8 by 7 feet, with a row of rectangular windows above three rows of grooved panels">
+      <defs>
+        <clipPath id="a400-photos-and-sizes">
+          <rect x="8" y="666" width="750" height="326"/>
+        </clipPath>
+        <!-- One 4-foot bay. Repeat four times for the double and twice for the single. -->
+        <g id="a400-panel">
+          <rect width="36" height="17"/>
+          <path d="M6 0v17 M12 0v17 M18 0v17 M24 0v17 M30 0v17" stroke-width=".8"/>
+        </g>
+        <g id="a400-pair">
+          <use href="#a400-panel" x="7"/>
+          <use href="#a400-panel" x="47"/>
+        </g>
+        <g id="a400-bay">
+          <rect x="7" y="4.5" width="76" height="17" fill="#eef2f6"/>
+          <path d="M26 4.5v17 M45 4.5v17 M64 4.5v17"/>
+          <use href="#a400-pair" y="30.5"/>
+          <use href="#a400-pair" y="56.5"/>
+          <use href="#a400-pair" y="82.5"/>
+        </g>
+      </defs>
+      <image href="assets/garage-door-models.png" width="1536" height="1024" clip-path="url(#a400-photos-and-sizes)"/>
+      <g fill="none" stroke="#656a79" stroke-width="1.1">
+        <g transform="translate(69.5 558.5)">
+          <rect width="360" height="104"/>
+          <path d="M0 26h360 M0 52h360 M0 78h360"/>
+          <use href="#a400-bay"/>
+          <use href="#a400-bay" x="90"/>
+          <use href="#a400-bay" x="180"/>
+          <use href="#a400-bay" x="270"/>
+        </g>
+        <g transform="translate(495.5 558.5)">
+          <rect width="180" height="104"/>
+          <path d="M0 26h180 M0 52h180 M0 78h180"/>
+          <use href="#a400-bay"/>
+          <use href="#a400-bay" x="90"/>
+        </g>
+      </g>
     </svg>
   </figure>
   <figure class="model-tile" id="A500">
