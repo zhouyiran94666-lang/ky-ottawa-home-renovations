@@ -187,8 +187,19 @@ linear-gradient(110deg,#fff 0%,#fff 45%,#f2f7fd 100%)}
 
 /* Door model & size visual guide */
 .model-guide-section{background:#f7f9fc}
-.model-guide-image{overflow:hidden;border-radius:22px;background:#fff;box-shadow:0 16px 45px rgba(20,30,70,.10);border:1px solid var(--line)}
-.model-guide-image img{display:block;width:100%;height:auto}
+.model-guide-image{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;overflow:hidden;border-radius:22px;background:var(--line);box-shadow:0 16px 45px rgba(20,30,70,.10);border:1px solid var(--line)}
+.model-tile{margin:0;padding:clamp(4px,.65vw,10px);background:#fff;scroll-margin-top:96px}
+.model-tile figcaption{margin:0 0 .25em 1.8%;color:var(--ink);font-size:clamp(1rem,2.15vw,1.75rem);font-weight:800;line-height:1.2}
+.model-tile svg{width:100%;height:auto;display:block;overflow:hidden}
+.model-summaries{grid-template-columns:repeat(2,minmax(0,1fr))}
+.model-summaries p{margin:0}
+@media(max-width:640px){
+  .model-summaries{gap:10px}
+  .model-summaries .service-card{padding:14px}
+  .model-summaries p{font-size:.87rem}
+  .model-guide-image{border-radius:12px}
+  .model-tile figcaption{margin-top:4px;margin-left:6px}
+}
 
 /* Keep selection section headings on one line on desktop */
 @media(min-width:981px){
