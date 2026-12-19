@@ -63,8 +63,51 @@
   </figure>
   <figure class="model-tile" id="A600">
     <figcaption>A600</figcaption>
-    <svg viewBox="778 554 750 438" width="750" height="438" overflow="hidden" role="img" aria-label="Dark garage doors with an arched row of windows, 16 by 7 feet and 8 by 7 feet">
-      <image href="assets/garage-door-models.png" width="1536" height="1024"/>
+    <svg viewBox="778 554 750 438" width="750" height="438" overflow="hidden" role="img" aria-label="A600 black garage doors, 16 by 7 feet and 8 by 7 feet, with an arched row of windows above three rows of grooved panels">
+      <defs>
+        <clipPath id="a600-photos-and-sizes">
+          <rect x="778" y="670" width="750" height="322"/>
+        </clipPath>
+        <g id="a600-panel">
+          <rect width="78" height="17"/>
+          <path d="M7.8 0v17 M15.6 0v17 M23.4 0v17 M31.2 0v17 M39 0v17 M46.8 0v17 M54.6 0v17 M62.4 0v17 M70.2 0v17" stroke-width=".8"/>
+        </g>
+        <g id="a600-bay">
+          <use href="#a600-panel" x="6" y="31.5"/>
+          <use href="#a600-panel" x="6" y="57.5"/>
+          <use href="#a600-panel" x="6" y="83.5"/>
+        </g>
+        <!-- Mirror each half to form one continuous arch across the top row. -->
+        <g id="a600-double-windows">
+          <path d="M6 13 Q45 9 84 6.74 V23 H6 Z M96 6.1 Q135 4.15 174 4 V23 H96 Z" fill="#eef2f6"/>
+          <path d="M25.5 11.1V23 M45 9.42V23 M64.5 7.97V23 M115.5 5.24V23 M135 4.6V23 M154.5 4.19V23"/>
+        </g>
+        <g id="a600-single-windows">
+          <path d="M6 13 Q45 4.64 84 4.05 V23 H6 Z" fill="#eef2f6"/>
+          <path d="M25.5 9.31V23 M45 6.58V23 M64.5 4.83V23"/>
+        </g>
+      </defs>
+      <image href="assets/garage-door-models.png" width="1536" height="1024" clip-path="url(#a600-photos-and-sizes)"/>
+      <g fill="none" stroke="#656a79" stroke-width="1.1">
+        <g transform="translate(846.5 560.5)">
+          <rect width="360" height="105"/>
+          <path d="M0 27h360 M0 53h360 M0 79h360"/>
+          <use href="#a600-double-windows"/>
+          <use href="#a600-double-windows" transform="translate(360 0) scale(-1 1)"/>
+          <use href="#a600-bay"/>
+          <use href="#a600-bay" x="90"/>
+          <use href="#a600-bay" x="180"/>
+          <use href="#a600-bay" x="270"/>
+        </g>
+        <g transform="translate(1282.5 560.5)">
+          <rect width="180" height="105"/>
+          <path d="M0 27h180 M0 53h180 M0 79h180"/>
+          <use href="#a600-single-windows"/>
+          <use href="#a600-single-windows" transform="translate(180 0) scale(-1 1)"/>
+          <use href="#a600-bay"/>
+          <use href="#a600-bay" x="90"/>
+        </g>
+      </g>
     </svg>
   </figure>
 </div></div></section><section class="section window-design-section"><div class="container"><div class="section-head window-head"><div><div class="kicker">WINDOWS FRAME</div><h2>Window designs.</h2></div><p>Choose from a variety of window configurations to match your style and home’s architecture.</p></div><div class="window-design-image window-design-image-live"><img src="assets/%E8%BD%A6%E5%BA%93%E9%97%A8%E7%AA%97%E8%AE%BE%E8%AE%A1%E5%B1%95%E7%A4%BA%E5%9B%BE.png" alt="Garage door window design options in 16 by 7 and 8 by 7 sizes" loading="lazy"></div></div></section><section class="section alt"><div class="container"><div class="section-head"><div><div class="kicker">Colour Options</div><h2>Choose your finish.</h2></div><p>A rich selection of classic colours, perfectly paired with various model patterns and layouts.</p></div><div class="colour-grid"><div class="colour-card"><span class="swatch sw-white"></span><h3>White</h3></div><div class="colour-card"><span class="swatch sw-almond"></span><h3>Almond</h3></div><div class="colour-card"><span class="swatch sw-sandstone"></span><h3>Sandstone</h3></div><div class="colour-card"><span class="swatch sw-charcoal"></span><h3>Charcoal</h3></div><div class="colour-card"><span class="swatch sw-brown"></span><h3>Brown</h3></div><div class="colour-card"><span class="swatch sw-darkbrown"></span><h3>Dark Brown</h3></div><div class="colour-card"><span class="swatch sw-black"></span><h3>Black</h3></div><div class="colour-card"><span class="swatch sw-woodgrain"></span><h3>Woodgrain</h3></div><div class="colour-card"><span class="swatch sw-walnutplank"></span><h3>Walnut Plank</h3></div><div class="colour-card"><span class="swatch sw-walnut"></span><h3>Walnut</h3></div><div class="colour-card"><span class="swatch sw-blackmatt"></span><h3>Black Matt</h3></div></div><p class="option-note">* The actual colour is subject to colour sample.</p></div></section>
